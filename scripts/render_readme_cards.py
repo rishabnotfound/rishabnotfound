@@ -38,7 +38,7 @@ TEXT = {
     "build_label": "Build",
     "build": "{top}, and more.",
     "stars_label": "Open source",
-    "stars": "Across {repos} public repos, led by {top1}.",
+    "stars": "Across {repos} original repos, led by {top1}.",
     **{k: v for k, v in CONFIG.get("text", {}).items() if v},
 }
 

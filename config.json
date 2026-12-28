@@ -21,7 +21,7 @@
     "build_label": "Build",
     "build": "{top}, and more full-stack web platforms and tooling.",
     "stars_label": "Open source",
-    "stars": "Across {repos} public repos, led by {top1}."
+    "stars": "Across {repos} original repos, led by {top1}."
   },
   "colors": {
     "background": "#0d1117",
