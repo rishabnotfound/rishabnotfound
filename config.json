@@ -1,0 +1,33 @@
+{
+  "username": "rishabnotfound",
+  "name": "Rishab Gautam",
+  "website": "https://rishab.cv",
+  "email": "contact@rishab.cv",
+  "headline": "Full-stack developer",
+  "bio": "I build full-stack web apps, and the backend is where I feel at home.\nI also like taking software apart: reverse engineering, scraping, cryptography.",
+  "skills": ["React", "Next.js", "TypeScript", "Node.js", "Tailwind CSS", "MongoDB", "PostgreSQL"],
+  "links": {
+    "leetcode": "https://leetcode.com/rishabnotfound/",
+    "instagram": "https://www.instagram.com/rishabnotfound/",
+    "linkedin": "https://www.linkedin.com/in/rishabnotfound/",
+    "github": "https://github.com/rishabnotfound"
+  },
+  "hide_repos": [],
+  "sections": ["heatmap", "activity", "tiles", "stack", "starred", "recent"],
+  "text": {
+    "heatmap": "Every day, *in blue*",
+    "starred": "Most *starred*",
+    "recent": "Recently *updated*",
+    "build_label": "Build",
+    "build": "{top}, and more full-stack web platforms and tooling.",
+    "stars_label": "Open source",
+    "stars": "Across {repos} public repos, led by {top1}."
+  },
+  "colors": {
+    "background": "#0d1117",
+    "text": "#f0f6fc",
+    "accent": "#4c82ff",
+    "accent2": "#ff6a5a",
+    "accent3": "#ffc81a"
+  }
+}
